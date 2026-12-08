@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.claude/
+AI _ AstrBot.html
+AI _ AstrBot_files/
+*.log

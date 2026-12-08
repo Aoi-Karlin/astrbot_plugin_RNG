@@ -1,0 +1,4 @@
+name: astrbot_plugin_RNG
+desc: 简单的骰子插件，支持 /d {max}，可选加减修正，可选 LLM 点评
+version: v0.1.0
+author: Abyss

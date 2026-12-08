@@ -1,0 +1,8 @@
+{
+  "use_llm": {
+    "type": "bool",
+    "description": "是否调用 LLM 点评结果",
+    "hint": "开启后，掷骰结果会交给当前会话的 LLM 生成一句点评；关闭则直接返回结果。",
+    "default": false
+  }
+}
